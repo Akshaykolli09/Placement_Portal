@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal - Authentication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <div class="auth-header">
+      <h2>Placement Portal</h2>
+      <p class="auth-subtitle">Welcome! Please login or register to continue.</p>
+    </div>
+
+    <div class="auth-tabs">
+      <div class="auth-tab active" id="tab-login">Login</div>
+      <div class="auth-tab" id="tab-student-reg">Student Reg</div>
+      <div class="auth-tab" id="tab-admin-reg">Admin Reg</div>
+    </div>
+
+    <!-- Login Form -->
+    <form id="login-form">
+      <div class="form-group">
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" class="form-control" required placeholder="name@domain.com">
+      </div>
+      <div class="form-group">
+        <label for="login-pass">Password</label>
+        <input type="password" id="login-pass" class="form-control" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+      <div class="text-center mt-4">
+        <p class="text-muted" style="font-size: 0.875rem;">Default admin: admin@portal.com / admin</p>
+        <p class="text-muted" style="font-size: 0.875rem;">Default student: student@portal.com / student</p>
+      </div>
+    </form>
+
+    <!-- Student Registration Form -->
+    <form id="student-reg-form" class="hidden">
+      <div class="form-group">
+        <label for="reg-s-name">Full Name</label>
+        <input type="text" id="reg-s-name" class="form-control" required placeholder="John Doe">
+      </div>
+      <div class="form-group">
+        <label for="reg-s-email">Email Address</label>
+        <input type="email" id="reg-s-email" class="form-control" required placeholder="john@example.com">
+      </div>
+      <div style="display: flex; gap: 1rem;">
+        <div class="form-group" style="flex: 1;">
+          <label for="reg-s-usn">USN</label>
+          <input type="text" id="reg-s-usn" class="form-control" required placeholder="1RV...">
+        </div>
+        <div class="form-group" style="flex: 1;">
+          <label for="reg-s-branch">Branch</label>
+          <input type="text" id="reg-s-branch" class="form-control" required placeholder="CS/IS/EC">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="reg-s-mobile">Mobile Number</label>
+        <input type="tel" id="reg-s-mobile" class="form-control" required placeholder="1234567890">
+      </div>
+      <div class="form-group">
+        <label for="reg-s-pass">Password</label>
+        <input type="password" id="reg-s-pass" class="form-control" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Register as Student</button>
+    </form>
+
+    <!-- Admin Registration Form -->
+    <form id="admin-reg-form" class="hidden">
+      <div class="form-group">
+        <label for="reg-a-name">Officer Name</label>
+        <input type="text" id="reg-a-name" class="form-control" required placeholder="Jane Doe">
+      </div>
+      <div class="form-group">
+        <label for="reg-a-email">Email Address</label>
+        <input type="email" id="reg-a-email" class="form-control" required placeholder="admin@domain.com">
+      </div>
+      <div class="form-group">
+        <label for="reg-a-pass">Password</label>
+        <input type="password" id="reg-a-pass" class="form-control" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Register as Admin</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

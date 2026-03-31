@@ -1,0 +1,1002 @@
+[
+  {
+    "uid": "student@portal.com",
+    "name": "Rahul Sharma",
+    "password": "student",
+    "mobile": "9876543201",
+    "branch": "CSE",
+    "usn": "1RV20ECE001",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 88,
+      "exam_2": 79,
+      "exam_3": 92
+    },
+    "placementStatus": {
+      "isPlaced": true,
+      "type": "Full-time",
+      "company": "Wipro"
+    }
+  },
+  {
+    "uid": "student2@portal.com",
+    "name": "Atharv Yadav",
+    "password": "student",
+    "mobile": "9876543202",
+    "branch": "ECE",
+    "usn": "1RV20ECE002",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 82,
+      "exam_2": 98,
+      "exam_3": 79
+    },
+    "placementStatus": {
+      "isPlaced": true,
+      "type": "Internship",
+      "company": "Google"
+    }
+  },
+  {
+    "uid": "student3@portal.com",
+    "name": "Pranav Mehta",
+    "password": "student",
+    "mobile": "9876543203",
+    "branch": "ECE",
+    "usn": "1RV20ECE003",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 39,
+      "exam_2": 30,
+      "exam_3": 28
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student4@portal.com",
+    "name": "Tara Rao",
+    "password": "student",
+    "mobile": "9876543204",
+    "branch": "ISE",
+    "usn": "1RV20ISE004",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 84,
+      "exam_2": 89,
+      "exam_3": 79
+    },
+    "placementStatus": {
+      "isPlaced": true,
+      "type": "Internship",
+      "company": "Wipro"
+    }
+  },
+  {
+    "uid": "student5@portal.com",
+    "name": "Shaurya Iyer",
+    "password": "student",
+    "mobile": "9876543205",
+    "branch": "ISE",
+    "usn": "1RV20ISE005",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 44,
+      "exam_2": 12,
+      "exam_3": 35
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student6@portal.com",
+    "name": "Ishaan Yadav",
+    "password": "student",
+    "mobile": "9876543206",
+    "branch": "ECE",
+    "usn": "1RV20ECE006",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 92,
+      "exam_2": 95,
+      "exam_3": 78
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student7@portal.com",
+    "name": "Reyansh Mishra",
+    "password": "student",
+    "mobile": "9876543207",
+    "branch": "ECE",
+    "usn": "1RV20ECE007",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 95,
+      "exam_2": 99,
+      "exam_3": 94
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student8@portal.com",
+    "name": "Krishna Yadav",
+    "password": "student",
+    "mobile": "9876543208",
+    "branch": "CV",
+    "usn": "1RV20CV008",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 45,
+      "exam_2": 41,
+      "exam_3": 21
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student9@portal.com",
+    "name": "Rohan Sharma",
+    "password": "student",
+    "mobile": "9876543209",
+    "branch": "ISE",
+    "usn": "1RV20ISE009",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 78,
+      "exam_2": 75,
+      "exam_3": 96
+    },
+    "placementStatus": {
+      "isPlaced": true,
+      "type": "Full-time",
+      "company": "TCS"
+    }
+  },
+  {
+    "uid": "student10@portal.com",
+    "name": "Krishna Jain",
+    "password": "student",
+    "mobile": "9876543210",
+    "branch": "ISE",
+    "usn": "1RV20ISE010",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 42,
+      "exam_2": 9,
+      "exam_3": 17
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student11@portal.com",
+    "name": "Vivaan Rao",
+    "password": "student",
+    "mobile": "9876543211",
+    "branch": "CSE",
+    "usn": "1RV20CSE011",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 40,
+      "exam_2": 17,
+      "exam_3": 32
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student12@portal.com",
+    "name": "Arjun Verma",
+    "password": "student",
+    "mobile": "9876543212",
+    "branch": "CSE",
+    "usn": "1RV20CSE012",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 30,
+      "exam_2": 47,
+      "exam_3": 36
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student13@portal.com",
+    "name": "Rishab Nair",
+    "password": "student",
+    "mobile": "9876543213",
+    "branch": "CSE",
+    "usn": "1RV20CSE013",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 73,
+      "exam_2": 64,
+      "exam_3": 59
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student14@portal.com",
+    "name": "Ananya Verma",
+    "password": "student",
+    "mobile": "9876543214",
+    "branch": "ECE",
+    "usn": "1RV20ECE014",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 73,
+      "exam_2": 60,
+      "exam_3": 72
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student15@portal.com",
+    "name": "Vihaan Iyer",
+    "password": "student",
+    "mobile": "9876543215",
+    "branch": "CSE",
+    "usn": "1RV20CSE015",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 93,
+      "exam_2": 91,
+      "exam_3": 78
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student16@portal.com",
+    "name": "Ishaan Sharma",
+    "password": "student",
+    "mobile": "9876543216",
+    "branch": "ISE",
+    "usn": "1RV20ISE016",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 38,
+      "exam_2": 28,
+      "exam_3": 48
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student17@portal.com",
+    "name": "Aarav Rao",
+    "password": "student",
+    "mobile": "9876543217",
+    "branch": "CSE",
+    "usn": "1RV20CSE017",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 85,
+      "exam_2": 91,
+      "exam_3": 90
+    },
+    "placementStatus": {
+      "isPlaced": true,
+      "type": "Full-time",
+      "company": "Infosys"
+    }
+  },
+  {
+    "uid": "student18@portal.com",
+    "name": "Sneha Verma",
+    "password": "student",
+    "mobile": "9876543218",
+    "branch": "ISE",
+    "usn": "1RV20ISE018",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 54,
+      "exam_2": 67,
+      "exam_3": 64
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student19@portal.com",
+    "name": "Aarav Kumar",
+    "password": "student",
+    "mobile": "9876543219",
+    "branch": "ECE",
+    "usn": "1RV20ECE019",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 99,
+      "exam_2": 94,
+      "exam_3": 89
+    },
+    "placementStatus": {
+      "isPlaced": true,
+      "type": "Full-time",
+      "company": "Amazon"
+    }
+  },
+  {
+    "uid": "student20@portal.com",
+    "name": "Aarav Das",
+    "password": "student",
+    "mobile": "9876543220",
+    "branch": "ECE",
+    "usn": "1RV20ECE020",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 83,
+      "exam_2": 79,
+      "exam_3": 83
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student21@portal.com",
+    "name": "Riya Patel",
+    "password": "student",
+    "mobile": "9876543221",
+    "branch": "CSE",
+    "usn": "1RV20CSE021",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 13,
+      "exam_2": 2,
+      "exam_3": 45
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student22@portal.com",
+    "name": "Isha Reddy",
+    "password": "student",
+    "mobile": "9876543222",
+    "branch": "CSE",
+    "usn": "1RV20CSE022",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 89,
+      "exam_2": 90,
+      "exam_3": 93
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student23@portal.com",
+    "name": "Ishaan Patel",
+    "password": "student",
+    "mobile": "9876543223",
+    "branch": "CSE",
+    "usn": "1RV20CSE023",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 22,
+      "exam_2": 5,
+      "exam_3": 22
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student24@portal.com",
+    "name": "Rohan Patel",
+    "password": "student",
+    "mobile": "9876543224",
+    "branch": "CV",
+    "usn": "1RV20CV024",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 76,
+      "exam_2": 95,
+      "exam_3": 91
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student25@portal.com",
+    "name": "Aditya Sharma",
+    "password": "student",
+    "mobile": "9876543225",
+    "branch": "CV",
+    "usn": "1RV20CV025",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 21,
+      "exam_2": 30,
+      "exam_3": 9
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student26@portal.com",
+    "name": "Arjun Iyer",
+    "password": "student",
+    "mobile": "9876543226",
+    "branch": "CV",
+    "usn": "1RV20CV026",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 47,
+      "exam_2": 2,
+      "exam_3": 46
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student27@portal.com",
+    "name": "Aanya Rao",
+    "password": "student",
+    "mobile": "9876543227",
+    "branch": "ME",
+    "usn": "1RV20ME027",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 57,
+      "exam_2": 50,
+      "exam_3": 53
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student28@portal.com",
+    "name": "Priya Das",
+    "password": "student",
+    "mobile": "9876543228",
+    "branch": "CSE",
+    "usn": "1RV20CSE028",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 31,
+      "exam_2": 6,
+      "exam_3": 9
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student29@portal.com",
+    "name": "Vihaan Menon",
+    "password": "student",
+    "mobile": "9876543229",
+    "branch": "CSE",
+    "usn": "1RV20CSE029",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 89,
+      "exam_2": 98,
+      "exam_3": 75
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student30@portal.com",
+    "name": "Ananya Sen",
+    "password": "student",
+    "mobile": "9876543230",
+    "branch": "ISE",
+    "usn": "1RV20ISE030",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 50,
+      "exam_2": 56,
+      "exam_3": 63
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student31@portal.com",
+    "name": "Diya Mehta",
+    "password": "student",
+    "mobile": "9876543231",
+    "branch": "CV",
+    "usn": "1RV20CV031",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 57,
+      "exam_2": 53,
+      "exam_3": 63
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student32@portal.com",
+    "name": "Pranav Menon",
+    "password": "student",
+    "mobile": "9876543232",
+    "branch": "ME",
+    "usn": "1RV20ME032",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 72,
+      "exam_2": 58,
+      "exam_3": 61
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student33@portal.com",
+    "name": "Diya Sharma",
+    "password": "student",
+    "mobile": "9876543233",
+    "branch": "CSE",
+    "usn": "1RV20CSE033",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 66,
+      "exam_2": 53,
+      "exam_3": 71
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student34@portal.com",
+    "name": "Tara Yadav",
+    "password": "student",
+    "mobile": "9876543234",
+    "branch": "ME",
+    "usn": "1RV20ME034",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 87,
+      "exam_2": 81,
+      "exam_3": 94
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student35@portal.com",
+    "name": "Riya Das",
+    "password": "student",
+    "mobile": "9876543235",
+    "branch": "CSE",
+    "usn": "1RV20CSE035",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 96,
+      "exam_2": 81,
+      "exam_3": 83
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student36@portal.com",
+    "name": "Reyansh Gupta",
+    "password": "student",
+    "mobile": "9876543236",
+    "branch": "ME",
+    "usn": "1RV20ME036",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 61,
+      "exam_2": 55,
+      "exam_3": 64
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student37@portal.com",
+    "name": "Rohan Gupta",
+    "password": "student",
+    "mobile": "9876543237",
+    "branch": "ME",
+    "usn": "1RV20ME037",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 46,
+      "exam_2": 48,
+      "exam_3": 16
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student38@portal.com",
+    "name": "Rishab Malhotra",
+    "password": "student",
+    "mobile": "9876543238",
+    "branch": "CV",
+    "usn": "1RV20CV038",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 8,
+      "exam_2": 26,
+      "exam_3": 40
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student39@portal.com",
+    "name": "Aditi Yadav",
+    "password": "student",
+    "mobile": "9876543239",
+    "branch": "ECE",
+    "usn": "1RV20ECE039",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 79,
+      "exam_2": 87,
+      "exam_3": 96
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student40@portal.com",
+    "name": "Riya Nair",
+    "password": "student",
+    "mobile": "9876543240",
+    "branch": "ISE",
+    "usn": "1RV20ISE040",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 69,
+      "exam_2": 62,
+      "exam_3": 57
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student41@portal.com",
+    "name": "Tara Malhotra",
+    "password": "student",
+    "mobile": "9876543241",
+    "branch": "CV",
+    "usn": "1RV20CV041",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 94,
+      "exam_2": 87,
+      "exam_3": 77
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student42@portal.com",
+    "name": "Kabir Nair",
+    "password": "student",
+    "mobile": "9876543242",
+    "branch": "ME",
+    "usn": "1RV20ME042",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 23,
+      "exam_2": 38,
+      "exam_3": 21
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student43@portal.com",
+    "name": "Kabir Nair",
+    "password": "student",
+    "mobile": "9876543243",
+    "branch": "ISE",
+    "usn": "1RV20ISE043",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 40,
+      "exam_2": 42,
+      "exam_3": 42
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student44@portal.com",
+    "name": "Riya Gupta",
+    "password": "student",
+    "mobile": "9876543244",
+    "branch": "ECE",
+    "usn": "1RV20ECE044",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 93,
+      "exam_2": 81,
+      "exam_3": 84
+    },
+    "placementStatus": {
+      "isPlaced": true,
+      "type": "Internship",
+      "company": "Microsoft"
+    }
+  },
+  {
+    "uid": "student45@portal.com",
+    "name": "Riya Iyer",
+    "password": "student",
+    "mobile": "9876543245",
+    "branch": "ECE",
+    "usn": "1RV20ECE045",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 35,
+      "exam_2": 42,
+      "exam_3": 10
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student46@portal.com",
+    "name": "Krishna Garg",
+    "password": "student",
+    "mobile": "9876543246",
+    "branch": "ME",
+    "usn": "1RV20ME046",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 99,
+      "exam_2": 80,
+      "exam_3": 95
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student47@portal.com",
+    "name": "Meera Garg",
+    "password": "student",
+    "mobile": "9876543247",
+    "branch": "ME",
+    "usn": "1RV20ME047",
+    "role": "student",
+    "status": "eligible",
+    "examScores": {
+      "exam_1": 79,
+      "exam_2": 96,
+      "exam_3": 96
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student48@portal.com",
+    "name": "Rishab Verma",
+    "password": "student",
+    "mobile": "9876543248",
+    "branch": "CSE",
+    "usn": "1RV20CSE048",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 38,
+      "exam_2": 1,
+      "exam_3": 6
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Full-time",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student49@portal.com",
+    "name": "Vivaan Iyer",
+    "password": "student",
+    "mobile": "9876543249",
+    "branch": "CV",
+    "usn": "1RV20CV049",
+    "role": "student",
+    "status": "needs guidance",
+    "examScores": {
+      "exam_1": 71,
+      "exam_2": 73,
+      "exam_3": 55
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  },
+  {
+    "uid": "student50@portal.com",
+    "name": "Priya Sharma",
+    "password": "student",
+    "mobile": "9876543250",
+    "branch": "CSE",
+    "usn": "1RV20CSE050",
+    "role": "student",
+    "status": "failed",
+    "examScores": {
+      "exam_1": 45,
+      "exam_2": 45,
+      "exam_3": 12
+    },
+    "placementStatus": {
+      "isPlaced": false,
+      "type": "Internship",
+      "company": ""
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "exam_1",
+    "title": "Quantitative Aptitude",
+    "maxMarks": 100
+  },
+  {
+    "id": "exam_2",
+    "title": "Technical Theory",
+    "maxMarks": 100
+  },
+  {
+    "id": "exam_3",
+    "title": "Hands-on Coding",
+    "maxMarks": 100
+  }
+]

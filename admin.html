@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Placement Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>Admin Panel</h2>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-item active" id="nav-students">
+        Students Directory
+      </div>
+      <div class="nav-item" id="nav-placed">
+        Placed Students
+      </div>
+      <div class="nav-item" id="nav-exams">
+        Manage Exams
+      </div>
+      <div class="nav-item" id="nav-jobs">
+        Post a Job
+      </div>
+    </nav>
+    <div style="padding: 1.5rem; border-top: 1px solid var(--border-color);">
+      <button class="btn btn-secondary btn-block" id="logout-btn">Logout</button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    
+    <!-- Students Section -->
+    <section id="section-students">
+      <div class="flex justify-between items-center mb-4">
+        <h2>Registered Students</h2>
+        <select id="filter-status" class="form-control" style="width: 200px;">
+          <option value="all">All Students</option>
+          <option value="eligible">Eligible</option>
+          <option value="needs guidance">Needs Guidance</option>
+          <option value="failed">Failed</option>
+        </select>
+      </div>
+      
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>USN</th>
+              <th>Branch</th>
+              <th>Status</th>
+              <th>Placement</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="student-table-body">
+            <!-- Populated via JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Placed Students Section -->
+    <section id="section-placed" class="hidden">
+      <h2 class="mb-4">Placed Students</h2>
+      
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>USN</th>
+              <th>Branch</th>
+              <th>Company</th>
+              <th>Type</th>
+              <th>Average Score</th>
+            </tr>
+          </thead>
+          <tbody id="placed-table-body">
+            <!-- Populated via JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Exams Section -->
+    <section id="section-exams" class="hidden">
+      <h2>Manage Exams</h2>
+      <div class="flex" style="gap: 2rem;">
+        <div class="card" style="flex: 1; margin-top: 1.5rem;">
+          <h3 class="mb-4">Create New Exam</h3>
+          <form id="exam-form">
+            <div class="form-group">
+              <label for="exam-title">Exam Title</label>
+              <input type="text" id="exam-title" class="form-control" required placeholder="e.g. General Knowledge Assessment">
+            </div>
+            <div class="form-group">
+              <label for="exam-max">Maximum Marks</label>
+              <input type="number" id="exam-max" class="form-control" required min="1" max="1000" value="100">
+            </div>
+            <button type="submit" class="btn btn-primary">Create Exam</button>
+          </form>
+        </div>
+        
+        <div class="card" style="flex: 1; margin-top: 1.5rem;">
+          <h3 class="mb-4">Existing Active Exams</h3>
+          <ul id="exams-list" style="list-style: none; padding: 0;">
+            <!-- Populated via JS -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Post Jobs Section -->
+    <section id="section-jobs" class="hidden">
+      <h2>Post a New Job</h2>
+      <div class="card" style="max-width: 600px; margin-top: 1.5rem;">
+        <form id="job-form">
+          <div class="form-group">
+            <label for="job-title">Job Title</label>
+            <input type="text" id="job-title" class="form-control" required placeholder="e.g. Software Engineer Intern">
+          </div>
+          <div class="form-group">
+            <label for="job-desc">Description</label>
+            <textarea id="job-desc" class="form-control" rows="4" required placeholder="Brief description of the role..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="job-link">Apply Link</label>
+            <input type="url" id="job-link" class="form-control" required placeholder="https://forms.gle/xyz">
+          </div>
+          <div class="form-group">
+            <label for="job-branch">Required Branch</label>
+            <select id="job-branch" class="form-control" required>
+              <option value="Any">Any Branch</option>
+              <option value="CSE">Computer Science (CSE)</option>
+              <option value="ISE">Information Science (ISE)</option>
+              <option value="ECE">Electronics (ECE)</option>
+              <option value="ME">Mechanical (ME)</option>
+              <option value="CV">Civil (CV)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="job-criteria">Minimum Eligibility Criteria</label>
+            <select id="job-criteria" class="form-control" required>
+              <option value="eligible">Eligible</option>
+              <option value="needs guidance">Needs Guidance</option>
+              <option value="failed">Failed (No minimum)</option>
+            </select>
+            <small class="text-muted" style="font-size: 0.75rem; display: block; margin-top: 0.25rem;">Students meeting or exceeding this criteria will see the Apply link.</small>
+          </div>
+          <button type="submit" class="btn btn-primary">Post Job</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Grade Modal -->
+<div class="modal-overlay" id="grade-modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3 style="margin: 0;">Update Student Status</h3>
+      <button class="modal-close" type="button">&times;</button>
+    </div>
+    <form id="grade-form">
+      <input type="hidden" id="grade-uid">
+      
+      <div id="dynamic-exam-inputs" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; max-height: 250px; overflow-y: auto;">
+        <!-- Dynamic fields populated from exams -->
+      </div>
+
+      <div class="card" style="background: var(--bg-color); padding: 1rem; margin-bottom: 1.5rem;">
+        <h4>Placement Status</h4>
+        <div class="form-group" style="margin-top: 1rem; margin-bottom: 0;">
+          <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+            <input type="checkbox" id="is-placed" style="width: 1rem; height: 1rem;">
+            Mark as Placed
+          </label>
+        </div>
+        
+        <div id="placement-details" style="display: none; margin-top: 1rem;">
+          <div class="form-group mb-4">
+            <label for="placement-type">Placement Type</label>
+            <select id="placement-type" class="form-control">
+              <option value="">-- Select Type --</option>
+              <option value="Full-time">Full-time</option>
+              <option value="Internship">Internship</option>
+            </select>
+          </div>
+          <div class="form-group mb-0">
+            <label for="placement-company">Company</label>
+            <input type="text" id="placement-company" class="form-control" placeholder="e.g. Google">
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; justify-content: flex-end; gap: 1rem;">
+        <button type="button" class="btn btn-secondary modal-close">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Changes</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

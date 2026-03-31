@@ -1,0 +1,8 @@
+[
+  {
+    "uid": "admin@portal.com",
+    "name": "Admin Officer",
+    "password": "admin",
+    "role": "admin"
+  }
+]

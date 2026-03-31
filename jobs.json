@@ -1,0 +1,202 @@
+[
+  {
+    "id": "job_1",
+    "title": "Data Analyst Intern - Role 1",
+    "description": "Exciting opportunity for ECE students. Minimum eligibility: eligible.",
+    "applyLink": "https://example.com/apply/job1",
+    "criteria": {
+      "minStatus": "eligible",
+      "branch": "ECE"
+    }
+  },
+  {
+    "id": "job_2",
+    "title": "Data Analyst Intern - Role 2",
+    "description": "Exciting opportunity for all students. Minimum eligibility: needs guidance.",
+    "applyLink": "https://example.com/apply/job2",
+    "criteria": {
+      "minStatus": "needs guidance",
+      "branch": "Any"
+    }
+  },
+  {
+    "id": "job_3",
+    "title": "Full Stack Developer - Role 3",
+    "description": "Exciting opportunity for CSE students. Minimum eligibility: eligible.",
+    "applyLink": "https://example.com/apply/job3",
+    "criteria": {
+      "minStatus": "eligible",
+      "branch": "CSE"
+    }
+  },
+  {
+    "id": "job_4",
+    "title": "Data Analyst Intern - Role 4",
+    "description": "Exciting opportunity for ISE students. Minimum eligibility: eligible.",
+    "applyLink": "https://example.com/apply/job4",
+    "criteria": {
+      "minStatus": "eligible",
+      "branch": "ISE"
+    }
+  },
+  {
+    "id": "job_5",
+    "title": "Data Analyst Intern - Role 5",
+    "description": "Exciting opportunity for all students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job5",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "Any"
+    }
+  },
+  {
+    "id": "job_6",
+    "title": "Software Engineer Intern - Role 6",
+    "description": "Exciting opportunity for ISE students. Minimum eligibility: needs guidance.",
+    "applyLink": "https://example.com/apply/job6",
+    "criteria": {
+      "minStatus": "needs guidance",
+      "branch": "ISE"
+    }
+  },
+  {
+    "id": "job_7",
+    "title": "Cloud Engineer - Role 7",
+    "description": "Exciting opportunity for all students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job7",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "Any"
+    }
+  },
+  {
+    "id": "job_8",
+    "title": "Software Engineer Intern - Role 8",
+    "description": "Exciting opportunity for all students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job8",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "Any"
+    }
+  },
+  {
+    "id": "job_9",
+    "title": "Full Stack Developer - Role 9",
+    "description": "Exciting opportunity for CSE students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job9",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "CSE"
+    }
+  },
+  {
+    "id": "job_10",
+    "title": "Full Stack Developer - Role 10",
+    "description": "Exciting opportunity for ECE students. Minimum eligibility: needs guidance.",
+    "applyLink": "https://example.com/apply/job10",
+    "criteria": {
+      "minStatus": "needs guidance",
+      "branch": "ECE"
+    }
+  },
+  {
+    "id": "job_11",
+    "title": "Cloud Engineer - Role 11",
+    "description": "Exciting opportunity for ME students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job11",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "ME"
+    }
+  },
+  {
+    "id": "job_12",
+    "title": "Trainee Developer - Role 12",
+    "description": "Exciting opportunity for CV students. Minimum eligibility: eligible.",
+    "applyLink": "https://example.com/apply/job12",
+    "criteria": {
+      "minStatus": "eligible",
+      "branch": "CV"
+    }
+  },
+  {
+    "id": "job_13",
+    "title": "Trainee Developer - Role 13",
+    "description": "Exciting opportunity for ISE students. Minimum eligibility: needs guidance.",
+    "applyLink": "https://example.com/apply/job13",
+    "criteria": {
+      "minStatus": "needs guidance",
+      "branch": "ISE"
+    }
+  },
+  {
+    "id": "job_14",
+    "title": "Data Analyst Intern - Role 14",
+    "description": "Exciting opportunity for CSE students. Minimum eligibility: needs guidance.",
+    "applyLink": "https://example.com/apply/job14",
+    "criteria": {
+      "minStatus": "needs guidance",
+      "branch": "CSE"
+    }
+  },
+  {
+    "id": "job_15",
+    "title": "Full Stack Developer - Role 15",
+    "description": "Exciting opportunity for all students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job15",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "Any"
+    }
+  },
+  {
+    "id": "job_16",
+    "title": "QA Tester - Role 16",
+    "description": "Exciting opportunity for ISE students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job16",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "ISE"
+    }
+  },
+  {
+    "id": "job_17",
+    "title": "Data Analyst Intern - Role 17",
+    "description": "Exciting opportunity for all students. Minimum eligibility: needs guidance.",
+    "applyLink": "https://example.com/apply/job17",
+    "criteria": {
+      "minStatus": "needs guidance",
+      "branch": "Any"
+    }
+  },
+  {
+    "id": "job_18",
+    "title": "Trainee Developer - Role 18",
+    "description": "Exciting opportunity for ECE students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job18",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "ECE"
+    }
+  },
+  {
+    "id": "job_19",
+    "title": "Full Stack Developer - Role 19",
+    "description": "Exciting opportunity for ECE students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job19",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "ECE"
+    }
+  },
+  {
+    "id": "job_20",
+    "title": "QA Tester - Role 20",
+    "description": "Exciting opportunity for ISE students. Minimum eligibility: failed.",
+    "applyLink": "https://example.com/apply/job20",
+    "criteria": {
+      "minStatus": "failed",
+      "branch": "ISE"
+    }
+  }
+]
